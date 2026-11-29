@@ -455,5 +455,28 @@
     "biz": "Nərvix Barber Studio",
     "hook": "Hər buraxılmış zəng — itirilmiş müştəri",
     "fallback": true
+  },
+  {
+    "date": "2026-11-29",
+    "format": "quiz+split+list",
+    "types": [
+      "quiz",
+      "split",
+      "list"
+    ],
+    "style": {
+      "palette": "ocean",
+      "font": "oswald",
+      "look": "bold",
+      "anim": "pop",
+      "trans": "fade",
+      "cta": "stack",
+      "music": "acoustic"
+    },
+    "sector": "beauty",
+    "topic": "Beauty salons: a quiz about late-night booking requests, then a split screen and the 3 classic mistakes",
+    "biz": "Selvora Beauty",
+    "hook": "Müştəri gecə yer istəyir. Nə edirsiniz?",
+    "fallback": true
   }
 ]
