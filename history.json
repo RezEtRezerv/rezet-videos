@@ -501,5 +501,28 @@
     "biz": "Qəzalto Restoran",
     "hook": "Cümə axşamı, zal dolu, telefon susmur",
     "fallback": true
+  },
+  {
+    "date": "2026-12-02",
+    "format": "question+tips+phone",
+    "types": [
+      "question",
+      "tips",
+      "phone"
+    ],
+    "style": {
+      "palette": "plum",
+      "font": "bricolage",
+      "look": "grain",
+      "anim": "rise",
+      "trans": "clock",
+      "cta": "center",
+      "music": "afro"
+    },
+    "sector": "clinic",
+    "topic": "Three ways clinics can reduce no-shows",
+    "biz": "Velorin Dental Clinic",
+    "hook": "Pasiyentlər qəbula niyə gəlmir?",
+    "fallback": true
   }
 ]
