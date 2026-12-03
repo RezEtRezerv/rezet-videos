@@ -524,5 +524,28 @@
     "biz": "Velorin Dental Clinic",
     "hook": "Pasiyentlər qəbula niyə gəlmir?",
     "fallback": true
+  },
+  {
+    "date": "2026-12-03",
+    "format": "question+beforeAfter+panel",
+    "types": [
+      "question",
+      "beforeAfter",
+      "panel"
+    ],
+    "style": {
+      "palette": "hotpink",
+      "font": "sora",
+      "look": "stripes",
+      "anim": "type",
+      "trans": "push",
+      "cta": "stamp",
+      "music": "mugham"
+    },
+    "sector": "beauty",
+    "topic": "Beauty salon before and after online booking",
+    "biz": "Lumora Beauty Salon",
+    "hook": "Rezervləri hələ də dəftərdə yazırsınız?",
+    "fallback": true
   }
 ]
