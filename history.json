@@ -547,5 +547,28 @@
     "biz": "Lumora Beauty Salon",
     "hook": "Rezervləri hələ də dəftərdə yazırsınız?",
     "fallback": true
+  },
+  {
+    "date": "2026-12-04",
+    "format": "chat+notifications+calendar",
+    "types": [
+      "chat",
+      "notifications",
+      "calendar"
+    ],
+    "style": {
+      "palette": "cherry",
+      "font": "archivo",
+      "look": "glow",
+      "anim": "highlight",
+      "trans": "slide",
+      "cta": "center",
+      "music": "trap"
+    },
+    "sector": "beauty",
+    "topic": "Late-night bookings at a nail studio",
+    "biz": "Mirelya Nail Studio",
+    "hook": "Gecə 23:10, müştəri yazır",
+    "fallback": true
   }
 ]
