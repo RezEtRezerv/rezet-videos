@@ -639,5 +639,28 @@
     "biz": "Tornavi Barber House",
     "hook": "əlində maşınka, telefon isə susmur",
     "fallback": true
+  },
+  {
+    "date": "2026-12-09",
+    "format": "calls+phone+cards",
+    "types": [
+      "calls",
+      "phone",
+      "cards"
+    ],
+    "style": {
+      "palette": "tangerine",
+      "font": "montserrat",
+      "look": "bold",
+      "anim": "mask",
+      "trans": "flip",
+      "cta": "stamp",
+      "music": "acoustic"
+    },
+    "sector": "barber",
+    "topic": "Missed calls cost bookings",
+    "biz": "Nərvix Barber Studio",
+    "hook": "Hər buraxılmış zəng — itirilmiş müştəri",
+    "fallback": true
   }
 ]
