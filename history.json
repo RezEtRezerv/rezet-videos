@@ -823,5 +823,28 @@
     "biz": "Qarvento Barber",
     "hook": "Bərbər qayçını yerə qoymadan bütün günü doldurdu",
     "fallback": true
+  },
+  {
+    "date": "2026-12-20",
+    "format": "pov+phone+review",
+    "types": [
+      "pov",
+      "phone",
+      "review"
+    ],
+    "style": {
+      "palette": "royal",
+      "font": "archivo",
+      "look": "glow",
+      "anim": "pop",
+      "trans": "slide",
+      "cta": "center",
+      "music": "acoustic"
+    },
+    "sector": "barber",
+    "topic": "Late-night bookings at a nail studio",
+    "biz": "Tornavi Barber House",
+    "hook": "əlində maşınka, telefon isə susmur",
+    "fallback": true
   }
 ]
