@@ -984,5 +984,28 @@
     "biz": "Mirelya Nail Studio",
     "hook": "Gecə 23:10, müştəri yazır",
     "fallback": true
+  },
+  {
+    "date": "2026-12-27",
+    "format": "caption+countdown+calendar",
+    "types": [
+      "caption",
+      "countdown",
+      "calendar"
+    ],
+    "style": {
+      "palette": "tangerine",
+      "font": "oswald",
+      "look": "stripes",
+      "anim": "slam",
+      "trans": "fade",
+      "cta": "stamp",
+      "music": "mugham"
+    },
+    "sector": "restaurant",
+    "topic": "Restaurants: why finding a table on Friday is hard, booking in 3 steps, the week filling up",
+    "biz": "Lumora Restoran",
+    "hook": "Cümə axşamı masa tapmaq niyə bu qədər çətindir?",
+    "fallback": true
   }
 ]
