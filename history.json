@@ -1099,5 +1099,28 @@
     "biz": "Selvora Beauty",
     "hook": "Müştəri gecə yer istəyir. Nə edirsiniz?",
     "fallback": true
+  },
+  {
+    "date": "2027-01-01",
+    "format": "calls+panel+review",
+    "types": [
+      "calls",
+      "panel",
+      "review"
+    ],
+    "style": {
+      "palette": "sunset",
+      "font": "oswald",
+      "look": "glow",
+      "anim": "pop",
+      "trans": "slide",
+      "cta": "center",
+      "music": "synthwave"
+    },
+    "sector": "restaurant",
+    "topic": "A restaurant's busy Friday handled online",
+    "biz": "Qəzalto Restoran",
+    "hook": "Cümə axşamı, zal dolu, telefon susmur",
+    "fallback": true
   }
 ]
